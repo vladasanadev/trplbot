@@ -1,0 +1,24 @@
+{
+  "name": "travel-ai-agent-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Telegram-based travel assistant that generates itineraries from social video URLs.",
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*"
+    ]
+  },
+  "scripts": {
+    "build": "npm run build -w backend && npm run build -w telegram-bot && npm run build -w dashboard",
+    "dev": "npm run dev -w backend",
+    "lint": "echo \"No root lint configured\"",
+    "test": "echo \"No root tests configured yet\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
